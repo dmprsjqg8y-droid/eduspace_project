@@ -1,0 +1,238 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ibrahim Al-Mansouri",
+      "email": "admin@school.edu",
+      "password": "$2a$10$Kc6N.ldxWu1bSsHEJWOL9eSdhS4/AmJEPUc5hM5v1ZOvdJkHtT5xK",
+      "role": "admin",
+      "avatar": "👨‍💼",
+      "dept": "Direction",
+      "phone": "+213555001",
+      "bio": "Director",
+      "joined": "2019-09-01",
+      "active": 1,
+      "created_at": "2026-05-08T17:22:26.096Z"
+    },
+    {
+      "id": 2,
+      "name": "Prof. Karim",
+      "email": "karim@school.edu",
+      "password": "$2a$10$NSb6GasEMT52tJw6tyyMguCXH1yUNTYcRkMjoNhLch2VFR8lNQ3hi",
+      "role": "teacher",
+      "avatar": "👨‍🏫",
+      "dept": "Math",
+      "phone": "+213555002",
+      "bio": "Professor",
+      "joined": "2020-09-01",
+      "active": 1,
+      "created_at": "2026-05-08T17:22:26.214Z"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Amira",
+      "email": "amira@school.edu",
+      "password": "$2a$10$ZDnho9e4U2nH4RW8Zovp5eDtCRvBsX.V0mvFR1jntddd2k04.68g2",
+      "role": "teacher",
+      "avatar": "👩‍🏫",
+      "dept": "Science",
+      "phone": "+213555003",
+      "bio": "Doctor",
+      "joined": "2020-09-01",
+      "active": 1,
+      "created_at": "2026-05-08T17:22:26.326Z"
+    },
+    {
+      "id": 4,
+      "name": "Sara",
+      "email": "sara@student.edu",
+      "password": "$2a$10$5ZpTu8qTSEu/Y2pzTH6CCupu06DSg0uHrKEO1r//Htn/1bDvXjdXG",
+      "role": "student",
+      "avatar": "👩‍🎓",
+      "dept": "CS",
+      "phone": "+213555005",
+      "bio": "Student",
+      "joined": "2023-09-01",
+      "active": 1,
+      "created_at": "2026-05-08T17:22:26.447Z"
+    },
+    {
+      "id": 5,
+      "name": "Amine",
+      "email": "amine@student.edu",
+      "password": "$2a$10$.Zlnw7HeCyqFBGiOgxXBc.oUSQnak2yH9eOSZiq7wO.OqoOkPNoMO",
+      "role": "student",
+      "avatar": "👨‍🎓",
+      "dept": "AI",
+      "phone": "+213555006",
+      "bio": "Student",
+      "joined": "2022-09-01",
+      "active": 1,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    },
+    {
+      "id": 6,
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "$2a$10$ZQPYHlBV7jSln3f.gshSsuoDizqTTVNOYqkLPM.WyVmUiW8OlssP6",
+      "role": "student",
+      "avatar": "👩‍🎓",
+      "dept": "",
+      "phone": "",
+      "bio": "",
+      "joined": "2026-05-13",
+      "active": 1,
+      "created_at": "2026-05-13T20:16:50.349Z"
+    },
+    {
+      "id": 7,
+      "name": "Test Utilisateur",
+      "email": "testuser2@example.com",
+      "password": "$2a$10$.UxLIQ6Obm6BzlvkZUW.wO6YF6Yd4jqC3PGwLCDT3IiAxzc6COVM2",
+      "role": "student",
+      "avatar": "👩‍🎓",
+      "dept": "",
+      "phone": "",
+      "bio": "",
+      "joined": "2026-05-13",
+      "active": 1,
+      "created_at": "2026-05-13T20:18:38.540Z"
+    },
+    {
+      "id": 8,
+      "name": "anas bougela",
+      "email": "anasbougela@gmail.com",
+      "password": "$2a$10$lHyAEX/rd8BZRho3i7S1tucTO98N.CUJQMAM/1Itg4y07.E6DwUgO",
+      "role": "student",
+      "avatar": "👩‍🎓",
+      "dept": "",
+      "phone": "",
+      "bio": "",
+      "joined": "2026-05-13",
+      "active": 1,
+      "created_at": "2026-05-13T20:19:17.750Z"
+    },
+    {
+      "id": 9,
+      "name": "saadab",
+      "email": "saadab@gmail.com",
+      "password": "$2a$10$5Fc7/5gBcLIW4d8q6Cih8.bJd0ESM9L7jRXxmpgc/zpaaW2T415R6",
+      "role": "teacher",
+      "avatar": "👨‍🏫",
+      "dept": "",
+      "phone": "",
+      "bio": "",
+      "joined": "2026-05-14",
+      "active": 1,
+      "created_at": "2026-05-14T15:17:58.057Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "code": "A-101",
+      "name": "Room A101",
+      "building": "Building A",
+      "floor": 1,
+      "capacity": 32,
+      "area": 65,
+      "type": "classroom",
+      "equipment": [
+        "Projector",
+        "WiFi",
+        "AC"
+      ],
+      "status": "available",
+      "pos_x": -6,
+      "pos_z": -5,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    },
+    {
+      "id": 2,
+      "code": "A-102",
+      "name": "Room A102",
+      "building": "Building A",
+      "floor": 1,
+      "capacity": 28,
+      "area": 58,
+      "type": "classroom",
+      "equipment": [
+        "Projector"
+      ],
+      "status": "available",
+      "pos_x": -2,
+      "pos_z": -5,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    },
+    {
+      "id": 3,
+      "code": "A-LAB",
+      "name": "Lab A",
+      "building": "Building A",
+      "floor": 1,
+      "capacity": 24,
+      "area": 110,
+      "type": "lab",
+      "equipment": [
+        "Computers",
+        "Servers"
+      ],
+      "status": "available",
+      "pos_x": 2,
+      "pos_z": -5,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    },
+    {
+      "id": 4,
+      "code": "B-201",
+      "name": "Room B201",
+      "building": "Building B",
+      "floor": 2,
+      "capacity": 30,
+      "area": 62,
+      "type": "classroom",
+      "equipment": [
+        "Screen"
+      ],
+      "status": "available",
+      "pos_x": -6,
+      "pos_z": 0,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    },
+    {
+      "id": 5,
+      "code": "LIB",
+      "name": "Library",
+      "building": "Building C",
+      "floor": 1,
+      "capacity": 90,
+      "area": 400,
+      "type": "library",
+      "equipment": [
+        "PCs",
+        "WiFi"
+      ],
+      "status": "available",
+      "pos_x": 6,
+      "pos_z": 0,
+      "created_at": "2026-05-08T17:22:26.562Z"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "room_id": 1,
+      "user_id": 2,
+      "date": "2026-05-04",
+      "time_from": "09:00",
+      "time_to": "11:00",
+      "purpose": "Math Class",
+      "note": "",
+      "status": "confirmed",
+      "approved_by": 1,
+      "created_at": "2026-05-08T17:22:26.562Z",
+      "updated_at": "2026-05-08T17:22:26.562Z"
+    }
+  ],
+  "notifications": []
+}
